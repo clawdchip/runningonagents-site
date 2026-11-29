@@ -461,6 +461,21 @@ img {
   padding-left: 20px;
 }
 
+.doc-alert {
+  padding: 18px 20px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  border: 1px solid rgba(248, 113, 113, 0.36);
+  background: rgba(127, 29, 29, 0.18);
+  color: #FCA5A5;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+
+.doc-alert strong {
+  color: #FEE2E2;
+}
+
 .inline-link {
   color: var(--cyan);
   text-decoration: underline;
