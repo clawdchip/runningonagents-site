@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FALLBACK — Offline Emergency Guides &amp; Local AI for iPhone | Running on Agents LLC</title>
+  <meta name="description" content="Works 100% with no cell signal or Wi-Fi. 284 plain-English emergency, power outage, water, food safety, and first-aid guides plus optional on-device Qwen AI and USGS offline topo maps." />
+  <link rel="icon" type="image/png" href="../assets/fallback-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .fb-hero { padding: 48px 0 36px; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 32px; align-items: center; }
+    .fb-app-badge { display: inline-flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    .fb-icon { width: 64px; height: 64px; border-radius: 16px; border: 1px solid rgba(249,115,22,0.45); box-shadow: 0 10px 28px rgba(0,0,0,0.55); }
+    .fb-pill { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border-radius: 999px; font-family: var(--font-mono); font-size: 11px; color: #34D399; border: 1px solid rgba(52,211,153,0.35); background: rgba(52,211,153,0.08); }
+    .fb-cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin: 22px 0 14px; }
+    .fb-cta-primary { display: inline-flex; align-items: center; gap: 10px; padding: 13px 22px; border-radius: 8px; font-weight: 700; font-size: 15px; background: #F97316; color: #04060A; box-shadow: 0 0 28px rgba(249,115,22,0.35); }
+    .fb-cta-secondary { display: inline-flex; align-items: center; gap: 8px; padding: 13px 18px; border-radius: 8px; font-weight: 600; font-size: 14px; border: 1px solid var(--line-strong); color: var(--cyan); background: rgba(56,189,248,0.08); }
+    .fb-preview-card { background: linear-gradient(155deg, #0B111C, #070A10); border: 1px solid rgba(249,115,22,0.32); border-radius: 16px; padding: 20px; box-shadow: 0 24px 64px rgba(0,0,0,0.65); }
+    .fb-tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 16px; }
+    .fb-tab { padding: 9px 12px; border-radius: 8px; border: 1px solid var(--line); background: rgba(255,255,255,0.03); color: var(--muted); font-family: var(--font-mono); font-size: 11.5px; font-weight: 600; cursor: pointer; text-align: left; }
+    .fb-tab.is-active { background: rgba(249,115,22,0.16); border-color: #F97316; color: #FFFFFF; }
+    .fb-screen { background: #F7F7F8; color: #0F172A; border-radius: 14px; padding: 18px; }
+    .fb-screen-top { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 10px; font-weight: 700; color: #059669; margin-bottom: 8px; }
+    .fb-metric { font-size: 32px; font-weight: 800; letter-spacing: -0.03em; color: #0F172A; line-height: 1.05; }
+    .fb-metric-sub { font-family: var(--font-mono); font-size: 10.5px; font-weight: 700; color: #EA580C; margin: 4px 0 8px; }
+    .fb-guide-title { font-size: 17px; font-weight: 700; margin: 0 0 10px; color: #0F172A; }
+    .fb-steps { margin: 0; padding-left: 18px; font-size: 13px; color: #334155; line-height: 1.5; }
+    .fb-steps li { margin-bottom: 5px; }
+    .fb-warn { margin-top: 12px; padding: 10px 12px; border-radius: 8px; background: #FEF2F2; border: 1px solid #FECACA; color: #991B1B; font-size: 12px; font-weight: 600; }
+    .pricing-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 20px; }
+    .price-card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; }
+    .price-card.is-hero { border-color: #F97316; background: linear-gradient(155deg, #101725, #0A0E17); box-shadow: 0 12px 32px rgba(249,115,22,0.12); }
+    .price-badge { display: inline-block; font-family: var(--font-mono); font-size: 10px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: rgba(249,115,22,0.16); color: #FDBA74; margin-bottom: 10px; }
+    .price-val { font-family: var(--font-mono); font-size: 26px; font-weight: 700; color: #FFFFFF; margin: 6px 0; }
+    @media (max-width: 960px) { .fb-hero { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) { .pricing-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="../">
+        <span class="brand-dot"></span>
+        <span>RUNNING ON AGENTS // FALLBACK</span>
+      </a>
+      <nav class="links" aria-label="Primary">
+        <a href="../">STUDIO</a>
+        <a class="is-current" href="./">FALLBACK APP</a>
+        <a href="../support/">SUPPORT</a>
+        <a href="../privacy/">PRIVACY</a>
+        <a href="../terms/">TERMS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="fb-hero">
+      <div>
+        <div class="fb-app-badge">
+          <img class="fb-icon" src="../assets/fallback-icon.png" alt="FALLBACK App Icon" width="64" height="64" />
+          <div>
+            <div class="fb-pill">● 100% OFFLINE • 31 LIFE-SAFETY GUIDES FREE</div>
+            <div style="font-family:var(--font-mono);font-size:11.5px;color:var(--muted);margin-top:5px;">iOS 17+ · ZERO TRACKING · ZERO ACCOUNT NEEDED</div>
+          </div>
+        </div>
+
+        <h1 class="hero-title" style="font-size:clamp(2.1rem,4vw,3.35rem);">Clear, calm answers when power &amp; cell towers fail.</h1>
+        <p class="lead" style="margin-bottom:18px;">
+          When outages overload cell service, websites and cloud AI stop loading. <strong>FALLBACK</strong> opens straight to emergencies with <strong>284 plain-English guides</strong> (including 31 always-free urgent cards), <strong>optional on-device Qwen AI &amp; Apple Intelligence synthesis</strong>, pre-cached <strong>USGS offline topo maps</strong>, custom evacuation corridors, and an overnight <strong>Bedside Outage Watch</strong>.
+        </p>
+
+        <div class="fb-cta-row">
+          <a class="fb-cta-primary" href="mailto:chris@runningonagents.com?subject=FALLBACK%20iOS%20TestFlight%20Access">Request TestFlight Access →</a>
+          <a class="fb-cta-secondary" href="#live-cards">Preview Verified Guide Cards ↓</a>
+        </div>
+        <div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);">
+          Educational preparedness reference · Always call 911 when phone service is available · Running on Agents LLC
+        </div>
+      </div>
+
+      <div id="live-cards" class="fb-preview-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+          <span class="mono-idx">V12 GUIDE PREVIEW</span>
+          <span style="font-family:var(--font-mono);font-size:10.5px;color:#34D399;">284 SAVED GUIDES</span>
+        </div>
+        <div class="fb-tabs" role="tablist">
+          <button class="fb-tab is-active" data-card="blackout" type="button">Power Out: First Hour</button>
+          <button class="fb-tab" data-card="freezer" type="button">4h / 48h Fridge Clock</button>
+          <button class="fb-tab" data-card="gas" type="button">Smell Gas Rule</button>
+          <button class="fb-tab" data-card="infant" type="button">Infant CPR (2 Thumbs)</button>
+        </div>
+        <div class="fb-screen" id="fb-card-stage">
+          <div class="fb-screen-top"><span>● OFFLINE READY • 0 BARS</span><span id="fb-cat">POWER OUT</span></div>
+          <div class="fb-metric" id="fb-metric">FIRST HOUR</div>
+          <div class="fb-metric-sub" id="fb-sub">LIGHT • FRIDGE SHUT • SAVE BATTERY</div>
+          <h2 class="fb-guide-title" id="fb-title">Power Outage: First Hour</h2>
+          <ol class="fb-steps" id="fb-steps">
+            <li>Get a flashlight or headlamp. Skip candles.</li>
+            <li>Keep the fridge and freezer shut (about 4 hrs fridge, 48 hrs full freezer).</li>
+            <li>Unplug TVs and computers, leave one light on, and turn on Low Power Mode.</li>
+          </ol>
+          <div class="fb-warn" id="fb-warn">Never run a generator, grill, or camp stove inside a home or garage. Carbon monoxide has no smell.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-sec" style="padding-top:16px;">
+      <div class="sec-head">
+        <div>
+          <span class="mono-idx">FAMILY SHARING INCLUDED // TRANSPARENT PRICING</span>
+          <h2 class="sec-title">31 Urgent Guides Always Free. Full Library Offline Forever.</h2>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card is-hero">
+          <div>
+            <span class="price-badge">3 DAYS FREE (ELIGIBLE ACCOUNTS) • FAMILY SHARING</span>
+            <h3 style="margin:4px 0 6px;">Annual Readiness Pass</h3>
+            <div class="price-val">$59.99<span style="font-size:13px;color:var(--muted);">/yr</span></div>
+            <p style="font-size:13px;color:var(--muted);">All 284 offline guides, on-device Qwen AI or Apple Intelligence summarization, USGS offline sector maps, evacuation routes, Bedside Outage Watch, and Family Emergency Card. Shareable via Apple Family Sharing.</p>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:11px;color:#34D399;">APPLE FAMILY SHARING ON</div>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <span class="price-badge" style="background:rgba(52,211,153,0.14);color:#6EE7B7;">ONE-TIME PURCHASE • FAMILY SHARING</span>
+            <h3 style="margin:4px 0 6px;">Lifetime Offline Pass</h3>
+            <div class="price-val">$149.99</div>
+            <p style="font-size:13px;color:var(--muted);">Pay once and unlock every guide, offline map tool, and on-device AI feature permanently with zero renewal bills. Eligible for Apple Family Sharing.</p>
+          </div>
+          <div style="font-family:var(--font-mono);font-size:11px;color:#34D399;">PAY ONCE • NO RENEWAL</div>
+        </div>
+      </div>
+
+      <div class="doc-alert" style="margin-top:24px;">
+        <strong>ALWAYS CALL 911 WHEN SIGNAL EXISTS:</strong> FALLBACK is an educational reference based on public AHA, AAP, CDC, EPA, FEMA, PHMSA, FoodSafety.gov, and Ready.gov guidance. 31 life-safety guides (bleeding, CPR, infant CPR, choking, gas leaks, CO alarms, burns, floods, and power outages) remain unlocked free without a subscription.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© 2026 Running on Agents LLC · Arizona, USA</span>
+      <div class="foot-links">
+        <a href="../">Studio Home</a>
+        <a href="../support/">Support</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+        <a href="mailto:chris@runningonagents.com">chris@runningonagents.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const CARDS = {
+        blackout: {
+          cat: "POWER OUT",
+          metric: "FIRST HOUR",
+          sub: "LIGHT • FRIDGE SHUT • SAVE BATTERY",
+          title: "Power Outage: First Hour",
+          steps: [
+            "Get a flashlight or headlamp. Skip candles.",
+            "Keep the fridge and freezer shut (about 4 hrs fridge, 48 hrs full freezer).",
+            "Unplug TVs and computers, leave one light on, and turn on Low Power Mode."
+          ],
+          warn: "Never run a generator, grill, or camp stove inside a home or garage. Carbon monoxide has no smell."
+        },
+        freezer: {
+          cat: "FOOD & FRIDGE SAFETY",
+          metric: "4H / 48H",
+          sub: "4 HR FRIDGE • 48 HR FULL FREEZER SHUT",
+          title: "Fridge & Freezer Safe Food Clock",
+          steps: [
+            "Keep doors shut and note the exact time power went out.",
+            "Unopened fridge holds <=40°F for ~4 hours; packed freezer holds ~48 hours.",
+            "Discard meat, poultry, eggs, dairy, and leftovers kept above 40°F over 2 hours."
+          ],
+          warn: "NEVER taste food to test if it is safe. Bacteria grow without odor or taste changes."
+        },
+        gas: {
+          cat: "GAS, FIRE & CO",
+          metric: "GET OUT",
+          sub: "NO SWITCHES • NO PHONES INDOORS",
+          title: "Smell Gas? Leave Immediately",
+          steps: [
+            "Get people and pets outside immediately without flipping switches or unplugging cords.",
+            "Call 911 and your gas utility emergency line from outside at a safe distance.",
+            "Return indoors only after emergency crews or the utility clear the building."
+          ],
+          warn: "NEVER turn a shut-off gas meter valve back on yourself."
+        },
+        infant: {
+          cat: "BABIES & KIDS",
+          metric: "1.5 IN • 30:2",
+          sub: "2-THUMB ENCIRCLING • 100-120/MIN",
+          title: "Infant CPR (Under 1 Year)",
+          steps: [
+            "Tap the baby's foot and shout; call 911 on speaker if unresponsive and not breathing.",
+            "Place both thumbs side-by-side below the nipple line with hands encircling the chest (or heel of 1 hand).",
+            "Push straight down 1.5 inches at 100-120/min with full chest recoil."
+          ],
+          warn: "Never squeeze ribs, lean on the chest between pushes, or press onto the soft belly."
+        }
+      };
+
+      const btns = document.querySelectorAll(".fb-tab");
+      btns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          btns.forEach(function (b) { b.classList.remove("is-active"); });
+          btn.classList.add("is-active");
+          const c = CARDS[btn.getAttribute("data-card")];
+          if (!c) return;
+          document.getElementById("fb-cat").textContent = c.cat;
+          document.getElementById("fb-metric").textContent = c.metric;
+          document.getElementById("fb-sub").textContent = c.sub;
+          document.getElementById("fb-title").textContent = c.title;
+          const ol = document.getElementById("fb-steps");
+          ol.innerHTML = c.steps.map(function (s) { return "<li>" + s + "</li>"; }).join("");
+          document.getElementById("fb-warn").textContent = c.warn;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
