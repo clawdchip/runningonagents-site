@@ -3,153 +3,372 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Running on Agents LLC — Autonomous Media, Audio &amp; Software Lab</title>
-  <meta name="description" content="Running on Agents LLC operates multi-agent production pipelines, local GPU creative studios, original instrumental music catalogs, and native iOS applications in Arizona." />
+  <title>Running on Agents LLC | AI in Real Life: Apps, Audio &amp; Workflows</title>
+  <meta name="description" content="Running on Agents LLC turns practical AI workflows into finished software, original audio channels, and build-in-public demonstrations in Arizona." />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="./">
-        <span class="brand-dot"></span>
-        <span>RUNNING ON AGENTS // ROA-01</span>
+        <img class="brand-mark" src="./favicon.svg" alt="" width="24" height="24" />
+        <span>RUNNING ON AGENTS</span>
       </a>
       <nav class="links" aria-label="Primary">
-        <a href="#projects">MODULES</a>
-        <a href="#ethos">SYSTEM</a>
+        <a href="#folder-explorer">TOOLS</a>
+        <a href="#tracks">BUILDS</a>
+        <a href="#workflow-switcher">WORKFLOWS</a>
+        <a href="./fallback/">FALLBACK</a>
         <a href="./support/">SUPPORT</a>
-        <a href="./privacy/">PRIVACY</a>
-        <a href="./terms/">TERMS</a>
-        <a class="pill-btn" href="mailto:chris@runningonagents.com">CONTACT</a>
+        <a class="pill-btn" href="mailto:support@runningonagents.com">CONTACT</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
     <section class="hero">
-      <div class="hud-top">
-        <span class="hud-chip"><span class="pulse"></span> SYS // ONLINE · AUTONOMOUS MEDIA &amp; SOFTWARE LAB</span>
-        <span>LOC // ARIZONA, USA</span>
+      <div class="hero-top-meta">
+        <span class="hud-chip"><span class="pulse"></span> PRACTICAL AI FOR CREATORS, BUILDERS, AND BUSINESSES</span>
+        <span class="hero-subtrack">TOOLS / WORKFLOWS / BUILDS / USE CASES</span>
       </div>
 
-      <h1 class="hero-title">Autonomous systems engineering <span>next-gen</span> audio, media, and iOS software.</h1>
-      <p class="lead">
-        Running on Agents LLC operates multi-agent production pipelines, local GPU creative studios, original instrumental catalogs, and focused consumer iOS apps in Arizona.
-      </p>
+      <div class="hero-grid">
+        <div class="hero-copy-box">
+          <div>
+            <div class="crt-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <h1 class="hero-title">AI in <span class="accent">real life</span>.<span class="block-cursor" aria-hidden="true"></span></h1>
+            <p class="lead">
+              <strong>Running on Agents</strong> is an Arizona studio that turns multi-agent AI workflows into finished tools people actually use. Download our offline iPhone emergency app <strong>FALLBACK</strong>, stream <strong>Quiet Hours Music</strong>, or follow our unedited build logs to see how real systems ship.
+            </p>
+          </div>
+
+          <div>
+            <div class="leverage-meter" aria-label="Interactive leverage gauge">
+              <div>
+                <div class="leverage-label">TURNING AI INTO REAL LEVERAGE.</div>
+                <div id="hero-meter-text" class="mono-idx" style="font-size:10.5px;color:var(--muted);margin-top:2px;">10/10 LEVERAGE ACTIVE</div>
+              </div>
+              <div id="hero-meter-bars" class="seg-bar" aria-hidden="true">
+                <span class="seg-block is-on"></span>
+                <span class="seg-block is-on"></span>
+                <span class="seg-block is-on"></span>
+                <span class="seg-block is-on"></span>
+                <span class="seg-block is-on"></span>
+                <span class="seg-block is-on"></span>
+                <span class="seg-block is-on"></span>
+                <span class="seg-block is-on"></span>
+                <span class="seg-block is-on"></span>
+                <span class="seg-block is-on"></span>
+              </div>
+            </div>
+
+            <div class="hero-cta-row">
+              <a class="cta is-primary" href="./fallback/">Explore FALLBACK App →</a>
+              <a class="cta" href="#folder-explorer">Explore System Directory ↓</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-workbench">
+          <div class="crt-frame">
+            <img src="./assets/v2/hero-crt-workbench.jpg" alt="Retro CRT desktop workstation with dusty-pink checklist sticky note reading automate, create, ship, grow" width="1536" height="864" />
+            <div class="crt-badge-bar">&gt;_ AZ LAB · MAC MINI + LOCAL GPU WORKBENCH</div>
+          </div>
+
+          <div class="sticky-deck">
+            <div class="sticky-note" aria-label="Studio operating checklist">
+              <div class="sticky-checks">
+                <button class="sticky-item is-selected" type="button" role="checkbox" data-sticky="automate" aria-checked="true">
+                  <span class="chk-box">[x]</span><span>automate</span>
+                </button>
+                <button class="sticky-item" type="button" role="checkbox" data-sticky="create" aria-checked="true">
+                  <span class="chk-box">[x]</span><span>create</span>
+                </button>
+                <button class="sticky-item" type="button" role="checkbox" data-sticky="ship" aria-checked="true">
+                  <span class="chk-box">[x]</span><span>ship</span>
+                </button>
+                <button class="sticky-item" type="button" role="checkbox" data-sticky="grow" aria-checked="true">
+                  <span class="chk-box">[x]</span><span>grow</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="sticky-payoff" aria-live="polite">
+              <span id="sticky-k" class="sticky-payoff-k">01 // AUTOMATE</span>
+              <p id="sticky-v" class="sticky-payoff-v">Turn repetitive research, file prep, and nightly checks into repeatable background runs with human approval before anything leaves the machine.</p>
+              <a id="sticky-link" class="sticky-payoff-link" href="#workflow-switcher">See 4-step workflow -></a>
+            </div>
+          </div>
+        </div>
+      </div>
 
       <div class="telemetry">
         <div class="tel-cell">
-          <div class="tel-k">ENTITY</div>
-          <div class="tel-v">Running on Agents LLC</div>
+          <div class="tel-k">STUDIO ENTITY</div>
+          <div class="tel-v">Running on Agents LLC (AZ)</div>
         </div>
         <div class="tel-cell">
-          <div class="tel-k">ARCHITECTURE</div>
-          <div class="tel-v">Multi-Agent + Local GPU</div>
+          <div class="tel-k">FLAGSHIP SOFTWARE</div>
+          <div class="tel-v"><a class="inline-link" href="./fallback/">FALLBACK Offline iOS App</a></div>
         </div>
         <div class="tel-cell">
-          <div class="tel-k">OUTPUT TRACKS</div>
-          <div class="tel-v">Audio · AI Media · iOS</div>
+          <div class="tel-k">BUILD LOGS</div>
+          <div class="tel-v">@runningonagents (Daily)</div>
         </div>
         <div class="tel-cell">
-          <div class="tel-k">UPLINK</div>
-          <div class="tel-v"><a class="inline-link" href="mailto:chris@runningonagents.com">chris@runningonagents.com</a></div>
+          <div class="tel-k">DIRECT CONTACT</div>
+          <div class="tel-v"><a class="inline-link" href="mailto:support@runningonagents.com">support@runningonagents.com</a></div>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="grid-sec">
+    <section id="folder-explorer" class="grid-sec">
       <div class="sec-head">
         <div>
-          <span class="mono-idx">DIRECTORY // ACTIVE MODULES</span>
-          <h2 class="sec-title">Production Channels &amp; Software</h2>
+          <span class="mono-idx">01 // INTERACTIVE SYSTEM DIRECTORY</span>
+          <h2 class="sec-title">What "Running on Agents" Actually Covers</h2>
         </div>
+        <p class="sec-note">Select a folder to inspect real workflows, outputs, and leverage metrics.</p>
       </div>
 
-      <article class="featured">
-        <div class="screen-wrap">
-          <img src="./assets/quiet-hours-room.jpg" alt="Quiet Hours Music handcrafted colored pencil rainy bay window study nook" width="1280" height="720" />
-          <div class="screen-hud">
-            <span>NODE_01 // QUIET HOURS MUSIC</span>
-            <span>STREAM: CALM FOCUS · -14 LUFS</span>
+      <div class="explorer-window">
+        <div class="explorer-topbar">
+          <span>📁 ROOT / RUNNING-ON-AGENTS / DIRECTORY</span>
+          <span>4 ACTIVE WORKFLOW FOLDERS</span>
+        </div>
+
+        <div class="explorer-grid">
+          <div class="exp-plate-pane">
+            <img id="exp-plate-img" src="./assets/v2/plate-builds-horizon.jpg" alt="Warm coral retro sun setting behind purple wireframe digital mountains" width="1536" height="864" />
+            <div class="exp-plate-cap">
+              <span id="exp-plate-label">FILE_02 // BUILDS_IN_PUBLIC.LOG</span>
+              <span id="exp-plate-stat" style="color:var(--peach);">80% FILLED</span>
+            </div>
+          </div>
+
+          <div class="exp-folders-pane" role="tablist" aria-label="Workspace folders">
+            <button class="folder-btn" type="button" role="tab" aria-selected="false" data-folder="education">
+              <span class="folder-left"><span>📁</span><span>AI Education</span></span>
+              <span class="folder-arrow">◀</span>
+            </button>
+            <button class="folder-btn is-active" type="button" role="tab" aria-selected="true" data-folder="builds">
+              <span class="folder-left"><span>📁</span><span>Builds (in Public)</span></span>
+              <span class="folder-arrow">◀</span>
+            </button>
+            <button class="folder-btn" type="button" role="tab" aria-selected="false" data-folder="automation">
+              <span class="folder-left"><span>📁</span><span>Automation &amp; Systems</span></span>
+              <span class="folder-arrow">◀</span>
+            </button>
+            <button class="folder-btn" type="button" role="tab" aria-selected="false" data-folder="usecases">
+              <span class="folder-left"><span>📁</span><span>Real-World Use Cases</span></span>
+              <span class="folder-arrow">◀</span>
+            </button>
+          </div>
+
+          <div class="exp-detail-pane" role="tabpanel" aria-live="polite">
+            <div>
+              <span id="exp-kicker" class="mono-idx">FOLDER 02 // BUILDS (IN PUBLIC)</span>
+              <h3 id="exp-title" class="exp-detail-title">Builds (in Public)</h3>
+              <p id="exp-desc" class="exp-detail-copy">
+                Unedited 30 to 90 second recordings of real agents finishing code, research, and media tasks on macOS and local GPUs.
+              </p>
+              <div id="exp-proof" class="exp-proof-box">01 Inbox Triage Agent    | Finished in production
+02 Nightly Research Run  | Auto-brief delivered
+03 iOS Release Pre-Check | Zero blocking issues</div>
+            </div>
+
+            <div class="exp-detail-foot">
+              <div>
+                <div class="seg-bar" id="exp-meter-bars" aria-hidden="true">
+                  <span class="seg-block is-on"></span>
+                  <span class="seg-block is-on"></span>
+                  <span class="seg-block is-on"></span>
+                  <span class="seg-block is-on"></span>
+                  <span class="seg-block is-on"></span>
+                  <span class="seg-block is-on"></span>
+                  <span class="seg-block is-on"></span>
+                  <span class="seg-block is-on"></span>
+                  <span class="seg-block"></span>
+                  <span class="seg-block"></span>
+                </div>
+                <div id="exp-meter-text" class="mono-idx" style="font-size:10.5px;color:var(--muted);margin-top:4px;">8/10 · LIVE BUILD LOGS</div>
+              </div>
+              <a id="exp-cta" class="cta" href="https://x.com/runningonagents" target="_blank" rel="noopener noreferrer">Follow Build Logs on X -></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tracks" class="grid-sec">
+      <div class="sec-head">
+        <div>
+          <span class="mono-idx">02 // SHIPPED SOFTWARE &amp; CHANNELS</span>
+          <h2 class="sec-title">Built Here, Running in Public</h2>
+        </div>
+        <p class="sec-note">Real iOS tools, daily agent logs, and original ambient audio.</p>
+      </div>
+
+      <article id="track-fallback" class="featured">
+        <div>
+          <div class="card-top">
+            <span class="mono-idx" style="color:var(--peach);">TRACK 01 // FLAGSHIP IPHONE APP</span>
+            <span class="hud-chip"><span class="pulse"></span> 40 GUIDES FREE FOREVER · ZERO TRACKING</span>
+          </div>
+
+          <div style="display:flex;align-items:center;gap:14px;margin:10px 0 12px;">
+            <img src="./assets/fallback-icon.png" alt="FALLBACK iOS App Icon" width="56" height="56" style="border-radius:14px;border:1px solid rgba(224,122,95,0.45);" />
+            <h3 style="margin:0;font-size:1.75rem;letter-spacing:-0.025em;">FALLBACK: Offline Emergency Guides &amp; Local AI</h3>
+          </div>
+
+          <p class="lead" style="font-size:15.5px;margin-bottom:16px;">
+            When outages overload cell towers, websites stop loading. <strong>FALLBACK</strong> puts <strong>284 plain-English guides</strong> for blackouts, water safety, first aid, and home shutoffs right on your iPhone alongside optional on-device Qwen AI and cached USGS topographic maps.
+          </p>
+
+          <div class="fb-spec-row" style="margin-bottom:18px;">
+            <span class="tag">284 OFFLINE GUIDES</span>
+            <span class="tag">LOCAL QWEN AI</span>
+            <span class="tag">USGS TOPO MAPS</span>
+            <span class="tag">ZERO ACCOUNTS</span>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <a class="cta is-primary" href="./fallback/">Explore FALLBACK →</a>
+            <a class="cta" href="./support/">App Support</a>
           </div>
         </div>
 
-        <div>
-          <div class="card-top">
-            <span class="mono-idx">MODULE 01 // AUDIO ENGINE</span>
-            <span class="hud-chip"><span class="pulse"></span> LAUNCHING</span>
+        <div class="fb-spotlight">
+          <img class="fb-spotlight-bg" src="./assets/v2/plate-fallback-moon.jpg" alt="Moody coral twilight clouds and moon backdrop for FALLBACK offline app" width="1536" height="864" />
+          <div class="fb-spotlight-inner">
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <span class="hud-chip is-coral"><span class="pulse is-coral"></span> 0 BARS · OFFLINE READY</span>
+              <span class="mono-idx" style="color:var(--ink);">iOS 17+ NATIVE</span>
+            </div>
+
+            <div class="fb-mini-card">
+              <div class="fb-mini-head">
+                <span>AIRPLANE MODE PREVIEW</span>
+                <span>NO SIGNAL NEEDED</span>
+              </div>
+              <div class="fb-mini-metric">FIRST HOUR: 4H FRIDGE · 48H FREEZER</div>
+              <p class="fb-mini-text">
+                1. Grab a flashlight instead of candles. 2. Keep fridge and freezer doors shut. 3. Unplug appliances and turn on Low Power Mode.
+              </p>
+            </div>
+
+            <div style="display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:11px;color:var(--ink);">
+              <span>VERIFIED: FEMA / USDA / AHA</span>
+              <a class="inline-link" href="./privacy/">Privacy Policy -></a>
+            </div>
           </div>
-          <h3 style="margin:4px 0 6px;font-size:1.7rem;letter-spacing:-0.025em;">Quiet Hours Music</h3>
-          <div style="font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-bottom:12px;">SPOTIFY CATALOG: LOWLIGHT HOURS</div>
-          <p style="margin:0;color:var(--muted);font-size:14.5px;">
-            Original, crystal-clear instrumental music and handcrafted animated worlds engineered for deep focus, calm evenings, and living-room ambient listening.
-          </p>
-          <div class="tag-row">
-            <span class="tag">YOUTUBE 24/7</span>
-            <span class="tag">SPOTIFY</span>
-            <span class="tag">HANDCRAFTED WORLDS</span>
-          </div>
-          <a class="cta" href="https://www.youtube.com/@QuietHoursMusicCo" target="_blank" rel="noopener noreferrer">Open @QuietHoursMusicCo →</a>
         </div>
       </article>
 
       <div class="lower">
-        <article class="card">
+        <article id="track-build-logs" class="card">
           <div>
             <div class="card-top">
-              <span class="mono-idx">MODULE 02 // FIELD OPS</span>
-              <span class="hud-chip"><span class="pulse"></span> ACTIVE</span>
+              <span class="mono-idx">TRACK 02 // BUILD IN PUBLIC</span>
+              <span class="hud-chip is-coral"><span class="pulse is-coral"></span> DAILY LOGS</span>
             </div>
-            <h3>Running on Agents</h3>
-            <p>Real-world agent orchestrations, local GPU rendering workflows, and build-in-public technical logs running cleanly in production.</p>
+            <h3>@runningonagents Build Logs</h3>
+            <p>
+              Real screen recordings showing AI agents reading inboxes, extracting research, rendering media on owned GPUs, and shipping iPhone code cleanly in production.
+            </p>
+            <div class="track-thumb">
+              <img src="./assets/v2/plate-leverage-bust.jpg" alt="Classical bust wearing retro glowing coral visor framed inside analog viewfinder reticles" width="1536" height="864" />
+            </div>
           </div>
+
           <div class="mini-links">
             <a href="https://x.com/runningonagents" target="_blank" rel="noopener noreferrer">X / @runningonagents</a>
-            <a href="https://www.instagram.com/runningonagents/" target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href="https://www.youtube.com/@runningonagents" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://www.instagram.com/runningonagents/" target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href="https://www.tiktok.com/@runningonagents" target="_blank" rel="noopener noreferrer">TikTok</a>
           </div>
         </article>
 
-        <article class="card">
+        <article id="track-quiet-hours" class="card">
           <div>
             <div class="card-top">
-              <span class="mono-idx">MODULE 03 // MOBILE LAB</span>
-              <span class="hud-chip is-pending"><span class="pulse is-dim"></span> IN DEV</span>
+              <span class="mono-idx">TRACK 03 // ORIGINAL AUDIO</span>
+              <span class="hud-chip"><span class="pulse"></span> STREAMING 24/7</span>
             </div>
-            <h3>FALLBACK &amp; Native iOS Apps</h3>
+            <h3>Quiet Hours Music</h3>
             <p>
-              Anchored by <strong>FALLBACK</strong> — native iOS offline emergency guides, local crisis search, and household preparedness tools currently in development.
+              Original instrumental music and handcrafted animated study rooms built for deep work and calm evenings. Streaming on YouTube (@QuietHoursMusicCo) and Spotify (Lowlight Hours).
             </p>
+            <div class="track-thumb" style="margin-bottom:12px;">
+              <img src="./assets/quiet-hours-room.jpg" alt="Quiet Hours Music handcrafted colored pencil rainy bay window study nook" width="1280" height="720" />
+            </div>
+            <div class="eq-strip">
+              <div class="eq-bars" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <span class="mono-idx" style="color:var(--muted);">-14 LUFS · CALM FOCUS WORLDS</span>
+              <span class="mono-idx" style="color:var(--peach);">∞ LOOP</span>
+            </div>
           </div>
+
           <div class="mini-links">
-            <a href="./fallback/">FALLBACK Overview →</a>
-            <a href="./support/">App Store Support</a>
-            <a href="./privacy/">Privacy Policy</a>
-            <a href="./terms/">Terms</a>
+            <a href="https://www.youtube.com/@QuietHoursMusicCo" target="_blank" rel="noopener noreferrer">Listen on YouTube →</a>
           </div>
         </article>
       </div>
+    </section>
 
-      <div id="ethos" class="ethos-grid">
+    <section id="workflow-switcher" class="grid-sec">
+      <div class="sec-head">
+        <div>
+          <span class="mono-idx">03 // LIVE PIPELINE PROOF</span>
+          <h2 class="sec-title">How a Single Build Actually Runs</h2>
+        </div>
+        <p class="sec-note">Click through all 4 stages using a real FALLBACK safety guide update.</p>
+      </div>
+
+      <div class="pipeline-box">
+        <div class="pipeline-tabs" role="tablist" aria-label="Build pipeline stages">
+          <button class="pipe-tab is-active" type="button" role="tab" aria-selected="true" data-pipe="brief">01 Brief &amp; Rules</button>
+          <button class="pipe-tab" type="button" role="tab" aria-selected="false" data-pipe="build">02 Multi-Agent Build</button>
+          <button class="pipe-tab" type="button" role="tab" aria-selected="false" data-pipe="verify">03 Independent Verifier</button>
+          <button class="pipe-tab" type="button" role="tab" aria-selected="false" data-pipe="ship">04 Shipped Result</button>
+        </div>
+
+        <div class="pipeline-body" role="tabpanel" aria-live="polite">
+          <div>
+            <span id="pipe-kicker" class="mono-idx" style="color:var(--peach);">STEP 01 // WRITTEN SPEC BEFORE GENERATION</span>
+            <h3 id="pipe-title" class="pipe-title">Start with a plain-English goal and strict rules.</h3>
+            <p id="pipe-desc" class="pipe-desc">
+              Every project opens with a clear written brief defining who the output helps, what verified public sources are allowed, and privacy boundaries.
+            </p>
+          </div>
+          <div id="pipe-proof" class="pipe-proof">EXAMPLE BRIEF: Power Outage First-Hour Card
+READABILITY: Grade 6 active verbs
+SOURCES: FEMA, FoodSafety.gov, Ready.gov
+BOUNDARY: Must open completely with 0 signal bars</div>
+        </div>
+      </div>
+
+      <div class="ethos-grid">
         <div class="ethos-box">
           <div class="mono-idx">01 // OWNED COMPUTE</div>
-          <h4>Local-First Pipelines</h4>
-          <p>Music generation, visual spaces, and creative tooling execute on owned workstation hardware with deterministic output quality.</p>
+          <h4>Local Hardware First</h4>
+          <p>Mac Mini orchestrators and owned workstation GPUs run media, verification, and builds cleanly without renting mystery black boxes.</p>
         </div>
         <div class="ethos-box">
-          <div class="mono-idx">02 // CRAFT</div>
-          <h4>High-Signal Design</h4>
-          <p>Mastered audio chains, atmospheric cinema stills, and distraction-free software built without template bloat.</p>
+          <div class="mono-idx">02 // PROOF OVER HYPE</div>
+          <h4>Verified Before Shipping</h4>
+          <p>Separate checking agents test file paths, browser logs, and factual accuracy before human review gives final sign-off.</p>
         </div>
         <div class="ethos-box">
           <div class="mono-idx">03 // PRIVACY</div>
           <h4>Zero Data Brokerage</h4>
-          <p>Static web footprint, on-device software defaults, and direct email support backed by Running on Agents LLC.</p>
+          <p>Static web presence, offline-first phone defaults, zero ad trackers, and direct email support backed by Running on Agents LLC.</p>
         </div>
       </div>
     </section>
@@ -159,12 +378,15 @@
     <div class="wrap foot">
       <span>© 2026 Running on Agents LLC · Arizona, USA</span>
       <div class="foot-links">
+        <a href="./fallback/">FALLBACK App</a>
         <a href="./support/">Support</a>
         <a href="./privacy/">Privacy</a>
         <a href="./terms/">Terms</a>
-        <a href="mailto:chris@runningonagents.com">chris@runningonagents.com</a>
+        <a href="mailto:support@runningonagents.com">support@runningonagents.com</a>
       </div>
     </div>
   </footer>
+
+  <script src="./app.js"></script>
 </body>
 </html>
