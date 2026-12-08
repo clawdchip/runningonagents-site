@@ -1,93 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Privacy Policy — Running on Agents LLC</title>
-  <meta name="description" content="Privacy Policy for websites and consumer applications published by Running on Agents LLC." />
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101014">
+<title>Privacy Policy | Running on Agents LLC</title>
+<meta name="description" content="Privacy Policy for websites and consumer applications published by Running on Agents LLC.">
+<link rel="canonical" href="https://runningonagents.com/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Running on Agents">
+<meta property="og:title" content="Privacy Policy | Running on Agents LLC">
+<meta property="og:description" content="Privacy Policy for websites and consumer applications published by Running on Agents LLC.">
+<meta property="og:url" content="https://runningonagents.com/privacy/">
+<meta property="og:image" content="https://runningonagents.com/assets/celestial-gritty.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@runningonagents">
+<link rel="icon" type="image/png" href="../assets/logo.png">
+<link rel="stylesheet" href="../site.css">
 </head>
-<body>
-  <header class="site-header">
-    <div class="wrap nav">
-      <a class="brand" href="../">
-        <span class="brand-dot"></span>
-        <span>RUNNING ON AGENTS // ROA-01</span>
-      </a>
-      <nav class="links" aria-label="Primary">
-        <a href="../#projects">MODULES</a>
-        <a href="../support/">SUPPORT</a>
-        <a class="is-current" href="./">PRIVACY</a>
-        <a href="../terms/">TERMS</a>
-        <a class="pill-btn" href="mailto:chris@runningonagents.com">CONTACT</a>
-      </nav>
-    </div>
-  </header>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
 
-  <main class="wrap">
-    <section class="doc-hero">
-      <span class="mono-idx">POLICY // EFFECTIVE NOVEMBER 28, 2026</span>
-      <h1 class="doc-title">Privacy Policy</h1>
-      <p class="lead" style="margin-bottom:0;">
-        How Running on Agents LLC handles information across this studio website and our consumer applications.
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="34" height="34">Running on Agents</a>
+    <nav class="nav" aria-label="Primary"><a href="../#builds">Builds</a><a href="../#engine">The Engine</a><a href="../#learn">Learn</a><a href="../#about">About</a></nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head wrap" aria-labelledby="page-title">
+    <p class="label">Policy / Effective November 28, 2026</p>
+    <h1 id="page-title">Privacy Policy</h1>
+    <p class="lede">How Running on Agents LLC handles information across this website and our consumer applications.</p>
+  </section>
+
+  <section class="doc-body wrap" aria-label="Privacy policy terms">
+    <div class="doc-panel">
+      <h2>1. Entity Scope</h2>
+      <p>
+        This Privacy Policy explains how <strong>Running on Agents LLC</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;), an Arizona limited liability company, collects, uses, and protects information across our web properties and mobile applications.
       </p>
-    </section>
 
-    <section class="doc-body">
-      <div class="doc-panel">
-        <h2>1. Entity Scope</h2>
-        <p>
-          This Privacy Policy explains how <strong>Running on Agents LLC</strong> ("we", "our", "us"), an Arizona limited liability company, collects, uses, and protects information across our web properties and mobile applications.
-        </p>
+      <h2>2. Data Minimalism</h2>
+      <ul>
+        <li><strong>Static Website Access:</strong> This website uses zero user tracking cookies, behavioral ad pixels, third-party fonts, or account logins. Standard server infrastructure logs (IP address and request metadata) may be processed temporarily solely for secure delivery.</li>
+        <li><strong>Direct Support Emails:</strong> Emails sent to <a class="inline-link" href="mailto:chris@runningonagents.com">chris@runningonagents.com</a> are used exclusively to reply to and resolve your inquiry.</li>
+        <li><strong>On-Device App Processing:</strong> Native iOS applications built for on-device workflows keep survival guides, household emergency cards, custom route plans, local AI queries, and cached map sectors directly on your device with zero developer backend servers.</li>
+        <li><strong>Optional Coarse Location &amp; Public Data Feeds:</strong> When you grant optional Location permission or choose a city in Maps, FALLBACK uses coarse location rounded to 0.1&deg; (~7 miles) solely to request county-level severe weather alerts (NOAA/NWS <code>api.weather.gov</code>), public outage counts (FCC <code>geo.fcc.gov</code> and ORNL ODIN <code>ornl.opendatasoft.com</code>), nearby M4.0+ earthquake feeds (<code>earthquake.usgs.gov</code>), or offline USGS topographic map tiles (<code>basemap.nationalmap.gov</code>). Coordinates are never sent to Running on Agents LLC, never linked to your identity, and never used for tracking or advertising.</li>
+        <li><strong>Optional On-Device Qwen AI Model Download:</strong> If you choose to download an optional local Qwen GGUF model inside Storage &amp; AI Settings, your device downloads pinned model weights directly over HTTPS from Hugging Face (<code>huggingface.co</code>) once. Once saved on device, all AI queries and summaries execute 100% locally with zero network requests.</li>
+        <li><strong>Optional Nearby Family Mesh Chat (Apple MultipeerConnectivity):</strong> Nearby family status and message sharing uses Apple&rsquo;s <code>MultipeerConnectivity</code> peer-to-peer Wi-Fi and Bluetooth radios solely between nearby devices that enter the same Household Join Code (verified locally via HMAC-SHA256). No relay servers are used and messages stay on participating devices.</li>
+        <li><strong>Optional City Search &amp; Route Lookups (Apple MapKit):</strong> Searching for a city or plotting an evacuation route while online uses Apple&rsquo;s native <code>MapKit</code> framework (<code>MKLocalSearch</code> and <code>MKDirections</code>) on your device, subject to Apple&rsquo;s MapKit privacy terms. Cached routes and downloaded USGS map sectors work offline afterward.</li>
+      </ul>
 
-        <h2>2. Data Minimalism</h2>
-        <ul>
-          <li><strong>Static Website Access:</strong> This website uses zero user tracking cookies, behavioral ad pixels, or account logins. Standard server infrastructure logs (IP address and request metadata) may be processed temporarily solely for secure delivery.</li>
-          <li><strong>Direct Support Emails:</strong> Emails sent to <a class="inline-link" href="mailto:chris@runningonagents.com">chris@runningonagents.com</a> are used exclusively to reply to and resolve your inquiry.</li>
-          <li><strong>On-Device App Processing:</strong> Native iOS applications built for on-device workflows keep survival guides, household emergency cards, custom route plans, local AI queries, and cached map sectors directly on your device with zero developer backend servers.</li>
-          <li><strong>Optional Coarse Location &amp; Public Data Feeds:</strong> When you grant optional Location permission or choose a city in Maps, FALLBACK uses coarse location rounded to 0.1° (~7 miles) solely to request county-level severe weather alerts (NOAA/NWS <code>api.weather.gov</code>), public outage counts (FCC <code>geo.fcc.gov</code> and ORNL ODIN <code>ornl.opendatasoft.com</code>), nearby M4.0+ earthquake feeds (<code>earthquake.usgs.gov</code>), or offline USGS topographic map tiles (<code>basemap.nationalmap.gov</code>). Coordinates are never sent to Running on Agents LLC, never linked to your identity, and never used for tracking or advertising.</li>
-          <li><strong>Optional On-Device Qwen AI Model Download:</strong> If you choose to download an optional local Qwen GGUF model inside Storage &amp; AI Settings, your device downloads pinned model weights directly over HTTPS from Hugging Face (<code>huggingface.co</code>) once. Once saved on device, all AI queries and summaries execute 100% locally with zero network requests.</li>
-          <li><strong>Optional Nearby Family Mesh Chat (Apple MultipeerConnectivity):</strong> Nearby family status and message sharing uses Apple's <code>MultipeerConnectivity</code> peer-to-peer Wi-Fi and Bluetooth radios solely between nearby devices that enter the same Household Join Code (verified locally via HMAC-SHA256). No relay servers are used and messages stay on participating devices.</li>
-          <li><strong>Optional City Search &amp; Route Lookups (Apple MapKit):</strong> Searching for a city or plotting an evacuation route while online uses Apple's native <code>MapKit</code> framework (<code>MKLocalSearch</code> and <code>MKDirections</code>) on your device, subject to Apple's MapKit privacy terms. Cached routes and downloaded USGS map sectors work offline afterward.</li>
-        </ul>
+      <h2>3. Zero Sale of Personal Data</h2>
+      <p>
+        We do <strong>not</strong> sell, rent, or monetize personal information to third-party advertisers or data brokers.
+      </p>
 
-        <h2>3. Zero Sale of Personal Data</h2>
-        <p>
-          We do <strong>not</strong> sell, rent, or monetize personal information to third-party advertisers or data brokers.
-        </p>
+      <h2>4. Third-Party Platforms &amp; Billing</h2>
+      <p>
+        Our channels and mobile applications may link to or operate through Apple App Store, YouTube, Spotify, X, Instagram, and TikTok. In-app purchases and subscriptions on iOS are processed solely by Apple via StoreKit; Running on Agents LLC never collects or stores your payment card details.
+      </p>
 
-        <h2>4. Third-Party Platforms &amp; Billing</h2>
-        <p>
-          Our channels and mobile applications may link to or operate through Apple App Store, YouTube, Spotify, X, Instagram, and TikTok. In-app purchases and subscriptions on iOS are processed solely by Apple via StoreKit; Running on Agents LLC never collects or stores your payment card details.
-        </p>
+      <h2>5. Children&rsquo;s Privacy</h2>
+      <p>
+        Our website, streaming channels, and software are intended for general audiences and are not directed to children under 13. We do not knowingly collect personal information from children under 13.
+      </p>
 
-        <h2>5. Children's Privacy</h2>
-        <p>
-          Our website, streaming channels, and software are intended for general audiences and are not directed to children under 13. We do not knowingly collect personal information from children under 13.
-        </p>
-
-        <h2>6. Deletion Requests &amp; Contact</h2>
-        <p>
-          To request deletion of prior support emails or ask privacy questions, contact <strong>Running on Agents LLC</strong> at <a class="inline-link" href="mailto:chris@runningonagents.com">chris@runningonagents.com</a>.
-        </p>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap foot">
-      <span>© 2026 Running on Agents LLC · Arizona, USA</span>
-      <div class="foot-links">
-        <a href="../">Home</a>
-        <a href="../support/">Support</a>
-        <a href="../terms/">Terms</a>
-        <a href="mailto:chris@runningonagents.com">chris@runningonagents.com</a>
-      </div>
+      <h2>6. Deletion Requests &amp; Contact</h2>
+      <p>
+        To request deletion of prior support emails or ask privacy questions, contact <strong>Running on Agents LLC</strong> at <a class="inline-link" href="mailto:chris@runningonagents.com">chris@runningonagents.com</a>.
+      </p>
     </div>
-  </footer>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="../"><img src="../assets/logo.png" alt="" width="34" height="34">Running on Agents</a><p>Practical AI for creators, builders, and businesses.</p></div>
+      <div><h3>Explore</h3><ul><li><a href="../#builds">Builds</a></li><li><a href="../#engine">The Engine</a></li><li><a href="../#learn">Learn</a></li><li><a href="../#about">About</a></li></ul></div>
+      <div><h3>Read</h3><ul><li><a href="../thesis/">The thesis</a></li><li><a href="../build-log/">Build log</a></li></ul></div>
+      <div><h3>Apps &amp; Legal</h3><ul><li><a href="../fallback/">FALLBACK</a></li><li><a href="../support/">Support</a></li><li><a href="./" aria-current="page">Privacy</a></li><li><a href="../terms/">Terms</a></li></ul></div>
+    </div>
+    <div class="foot-base"><span>&copy; 2026 Running on Agents LLC, Arizona, USA</span><a href="mailto:chris@runningonagents.com">chris@runningonagents.com</a></div>
+  </div>
+</footer>
 </body>
 </html>
