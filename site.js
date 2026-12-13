@@ -42,7 +42,7 @@ const signals = [
   'M0 34h12l14-10 14 5 22-17 19 12 22-16 13 5 16-9h8'
 ];
 const caption = document.querySelector('.monitor figcaption');
-const outputs = ['Opening line', 'Shot list', 'Review queue', 'Next brief'];
+const outputs = ['Signal', 'Creative', 'Quality gate', 'Compound'];
 function displayStage(index) {
   stages.forEach((stage, i) => {
     stage.open = i === index;
