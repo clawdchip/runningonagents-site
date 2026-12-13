@@ -1,133 +1,202 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#101014">
-<title>Running on Agents</title>
-<meta name="description" content="Ideas to income. On repeat. Daily AI builds, agent workflows, and the exact AI tools we run.">
-<link rel="canonical" href="https://runningonagents.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Running on Agents">
-<meta property="og:title" content="Running on Agents">
-<meta property="og:description" content="Ideas to income. On repeat. Daily AI builds, agent workflows, and the exact AI tools we run.">
-<meta property="og:url" content="https://runningonagents.com/">
-<meta property="og:image" content="https://runningonagents.com/assets/celestial-gritty.webp">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@RunningOnAgents">
-<link rel="icon" type="image/png" href="assets/logo.png">
-<link rel="stylesheet" href="site.css">
-<script src="site.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d0d10">
+  <title>Running on Agents | Ideas to income. On repeat.</title>
+  <meta name="description" content="An independent AI engineering and marketing studio. Explore how Chris turns product ideas into customer demand and get the field guides behind the work.">
+  <link rel="canonical" href="https://runningonagents.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Running on Agents">
+  <meta property="og:title" content="Running on Agents | Ideas to income. On repeat.">
+  <meta property="og:description" content="Explore the AI marketing and distribution engine. Get practical playbooks for running agents, directing creative and finding customers.">
+  <meta property="og:url" content="https://runningonagents.com/">
+  <meta property="og:image" content="https://runningonagents.com/assets/perspective-footer.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@RunningOnAgents">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrumentserif-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrumentserif-italic.woff2" crossorigin>
+  <link rel="stylesheet" href="home.css">
+  <script src="site.js" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
-
-<header class="bar over">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+</svg>
+<header class="masthead">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="34" height="34">Running on Agents</a>
-    <nav class="nav" aria-label="Primary"><a href="#stack">AI Stack</a><a href="#builds">Builds</a><a href="https://x.com/RunningOnAgents" target="_blank" rel="noopener noreferrer">X</a><a href="fallback/">FALLBACK</a></nav>
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="48" height="48">Running on Agents</a>
+    <button type="button" class="menu" hidden aria-controls="links" aria-expanded="false">Menu<span></span></button>
+    <nav aria-label="Main" id="links">
+      <a href="#thesis">Our Thesis</a>
+      <a href="#engine">The Engine</a>
+      <a href="#learn">Field Guides</a>
+      <a class="contact" href="mailto:chris@runningonagents.com">Get in touch <svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </nav>
   </div>
 </header>
-
 <main id="main">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-art"><img src="assets/celestial-gritty.webp" alt="" width="1672" height="941" fetchpriority="high"></div>
-    <div class="wrap hero-copy">
-      <p class="label">Running on Agents / Est. 2026</p>
-      <h1 id="hero-title">Ideas to income. On repeat.</h1>
-      <p class="lede">Daily AI builds, agent workflows, and the exact tools we run on local hardware and cloud models. Less AI news. More AI at work.</p>
-      <div class="actions"><a class="btn" href="#stack">See the AI Stack</a><a class="btn ghost" href="https://x.com/RunningOnAgents" target="_blank" rel="noopener noreferrer">Follow on X</a></div>
+  <section class="hero" aria-labelledby="headline">
+    <div class="landscape" aria-hidden="true">
+      <img class="active" src="assets/perspective-footer.webp" width="1672" height="941" alt="" fetchpriority="high">
+      <img src="assets/celestial-gritty.webp" width="1672" height="941" alt="" fetchpriority="low">
+      <img src="assets/digital-frontier.webp" width="1672" height="941" alt="" fetchpriority="low">
+      <svg class="orbit" viewBox="0 0 800 480" fill="none">
+        <path d="M-40 439C16 507 578 283 794 95S475 52 275 145"/>
+        <path class="star" d="M603 237q1-18 17-19-16-1-17-19-1 18-17 19 16 1 17 19"/>
+        <circle cx="275" cy="145" r="3"/>
+      </svg>
+    </div>
+    <div class="wrap lead">
+      <p class="eyebrow"><span class="light"></span>AI engineering &amp; marketing studio</p>
+      <h1 id="headline">Ideas to income.<br><em>On repeat.</em></h1>
+      <p class="intro">I’m Chris. I build AI systems that turn product ideas into customer demand. Then I write the playbooks.</p>
+      <div class="actions">
+        <a class="button" href="#learn"><svg aria-hidden="true"><use href="#book"/></svg>Shop field guides</a>
+        <a class="text-link" href="#engine">Explore the engine <svg class="down" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="wrap scene-bar" hidden>
+      <div class="scenes" role="group" aria-label="Landscape artwork">
+        <span aria-live="polite" aria-atomic="true"><span class="sr">Scene </span><b>01</b><i></i><span class="sr"> of </span>03</span>
+        <button type="button" aria-label="Previous landscape"><svg class="back" aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button type="button" aria-label="Next landscape"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
     </div>
   </section>
 
-  <section class="section" id="stack" aria-labelledby="stack-title">
-    <div class="wrap">
-      <div class="head">
-        <div><p class="label">The AI Stack</p><h2 id="stack-title">The exact tools we run every day.</h2></div>
-        <p>Every tool below is tested inside our real daily workflows. Some links below are affiliate links that help support our builds at no extra cost to you.</p>
+  <section id="thesis" class="chapter" aria-labelledby="belief">
+    <div class="wrap thesis-grid">
+      <div>
+        <p class="label">Our thesis</p>
+        <h2 id="belief">Software got<br>easier to ship.<br><em>Demand didn’t.</em></h2>
       </div>
-      <div class="stack-grid">
-        <article class="stack-card featured">
-          <div class="stack-top"><h3>Higgsfield AI</h3><span class="stack-perk">Up to 50% off</span></div>
-          <p class="stack-cat">AI Cinema &amp; Viral Video</p>
-          <p>Turn short prompts into cinema-grade commercials and B-roll in minutes. Our go-to engine for high-retention AI video demos.</p>
-          <a class="more" href="stack/#higgsfield">Open tool details</a>
-        </article>
-        <article class="stack-card">
-          <div class="stack-top"><h3>n8n Cloud</h3><span class="stack-perk">Agent Workflows</span></div>
-          <p class="stack-cat">Automation</p>
-          <p>Visual multi-step agent pipelines connecting LLMs, webhooks, and APIs without fragile glue code.</p>
-          <a class="more" href="stack/#n8n">Open tool details</a>
-        </article>
-        <article class="stack-card">
-          <div class="stack-top"><h3>Make.com</h3><span class="stack-perk">No-Code Ops</span></div>
-          <p class="stack-cat">Workflow Automation</p>
-          <p>Fast visual automations for creators and small teams wiring forms, content queues, and CRM triggers.</p>
-          <a class="more" href="stack/#make">Open tool details</a>
-        </article>
-        <article class="stack-card">
-          <div class="stack-top"><h3>ElevenLabs</h3><span class="stack-perk">AI Voice</span></div>
-          <p class="stack-cat">Audio &amp; Voice</p>
-          <p>Natural human-grade voice synthesis and audio cloning for video narration and voice agents.</p>
-          <a class="more" href="stack/#elevenlabs">Open tool details</a>
-        </article>
-        <article class="stack-card">
-          <div class="stack-top"><h3>OpusClip</h3><span class="stack-perk">Short-Form</span></div>
-          <p class="stack-cat">AI Video Slicing</p>
-          <p>Turns long-form demos into captioned vertical clips ready for Reels, Shorts, and TikTok.</p>
-          <a class="more" href="stack/#opusclip">Open tool details</a>
-        </article>
-        <article class="stack-card">
-          <div class="stack-top"><h3>Skool</h3><span class="stack-perk">Community</span></div>
-          <p class="stack-cat">Creator Platform</p>
-          <p>Clean, high-retention community and course platform for builder groups and digital products.</p>
-          <a class="more" href="stack/#skool">Open tool details</a>
-        </article>
+      <div class="letter">
+        <p>Give ten builders the same idea on Friday. By Monday, you’ll have ten apps. Which one will someone tell a friend about?</p>
+        <p>That’s the moat now. Marketing that speaks to a real frustration. The taste to cut a beautiful shot that says nothing. Distribution that puts the right demo in front of the person who needs it.</p>
+        <p>I run this studio solo. I study every handoff in the AI distribution engine, from the first customer quote to the agent that flags a weak cut. I stress-test each step, document what breaks, and turn the workflows I can repeat into playbooks.</p>
+        <div class="byline"><img src="assets/logo.png" alt="" width="46" height="46"><span>Chris <small>Founder, Running on Agents</small></span></div>
       </div>
-      <p class="note"><a class="more" href="stack/">View full AI Stack &amp; affiliate disclosure</a></p>
     </div>
   </section>
 
-  <section class="section" id="builds" aria-labelledby="builds-title">
+  <section id="engine" class="chapter" aria-labelledby="engine-title">
     <div class="wrap">
-      <div class="head">
-        <div><p class="label">Builds</p><h2 id="builds-title">What we&rsquo;re shipping.</h2></div>
-        <p>Consumer utility apps and original media channels powered by the exact same agent harness we demo daily.</p>
+      <p class="label">The engine</p>
+      <h2 id="engine-title">The AI marketing &amp;<br><em>distribution engine.</em></h2>
+      <div class="engine-grid">
+        <figure class="monitor">
+          <img src="assets/crt-gritty.webp" alt="Vintage computer glowing coral on a studio workbench" loading="lazy" width="1672" height="941">
+          <div class="screen" hidden aria-hidden="true">
+            <span></span>
+            <svg viewBox="0 0 140 40"><path pathLength="1"/></svg>
+            <b></b>
+          </div>
+          <figcaption hidden aria-live="polite" aria-atomic="true"><span class="eyebrow"></span><p></p></figcaption>
+        </figure>
+        <div class="workflow">
+          <p class="description">Follow one idea through the engine. A reading app that remembers the exact sentence where you stopped.</p>
+          <div class="stages">
+            <details name="engine" data-command="research" open>
+              <summary>Find the hook</summary>
+              <p>I look for the complaint that keeps turning up in reviews. “I always lose my place” gives me a better opening line than a list of features.</p>
+              <p class="output">“How many times have you read this paragraph?”</p>
+            </details>
+            <details name="engine" data-command="produce">
+              <summary>Direct zero-slop UGC</summary>
+              <p>I storyboard three openings around one real screen recording. Then I check the generated footage frame by frame for drifting eyelines, odd hands and light that changes mid-shot.</p>
+              <p class="output">A thumb scrolls back. The same sentence. Again.</p>
+            </details>
+            <details name="engine" data-command="route">
+              <summary>Queue the agents</summary>
+              <p>My Mac mini routes the work across models. Local agents sort takes. A writing model tightens the script. A vision model flags continuity errors. I watch the cut on a phone.</p>
+              <p class="output">Review cut 02. The highlighted line jumps between shots.</p>
+            </details>
+            <details name="engine" data-command="measure">
+              <summary>Test for demand</summary>
+              <p>I adapt the cut to each feed and change one hook at a time. I track who tries the app and comes back to read. That’s the signal I use to write the next brief.</p>
+              <p class="output">Which hook brought readers back for chapter two?</p>
+            </details>
+          </div>
+        </div>
       </div>
-      <ul class="builds">
-        <li class="build">
-          <h3>FALLBACK</h3>
-          <span class="status">TestFlight beta</span>
-          <div><p>An offline iPhone reference for outages and emergencies, with 284 plain-English guides, optional on-device AI, and a Zero Kill-Switch Guarantee.</p><a class="more" href="fallback/">See FALLBACK</a></div>
-        </li>
-        <li class="build">
-          <h3>Quiet Hours Music</h3>
-          <span class="status live">Live on YouTube</span>
-          <div><p>Original instrumental focus music and handcrafted animated rooms on YouTube (@QuietHoursMusicCo), with the Lowlight Hours catalog expanding across streaming platforms.</p><a class="more" href="https://www.youtube.com/@QuietHoursMusicCo" target="_blank" rel="noopener noreferrer">Open @QuietHoursMusicCo</a></div>
-        </li>
-      </ul>
     </div>
   </section>
 
-  <section class="closing" aria-labelledby="closing-title">
-    <img src="assets/perspective-footer.webp" alt="A lone figure standing beneath a vast coral planet" width="1672" height="941" loading="lazy">
+  <section id="learn" class="chapter" aria-labelledby="editions-title">
     <div class="wrap">
-      <h2 id="closing-title">AI, applied.</h2>
-      <p class="closing-line">Daily agent workflows, practical tools, and real builds by Running on Agents LLC.</p>
-      <div class="actions"><a class="btn" href="stack/">Open the AI Stack</a><a class="btn ghost" href="https://x.com/RunningOnAgents" target="_blank" rel="noopener noreferrer">Follow @RunningOnAgents</a></div>
+      <p class="label">Studio editions</p>
+      <h2 id="editions-title">Field guides &amp; <em>playbooks.</em></h2>
+      <div class="editions">
+        <article>
+          <div class="product">
+            <span class="edition">Vol. 01</span>
+            <div class="cover operator" aria-hidden="true">
+              <span>Running on Agents &nbsp; / &nbsp; 01</span>
+              The Agent<br>Operator<br><em>Field Guide</em>
+            </div>
+          </div>
+          <div class="offer">
+            <p class="eyebrow"><span class="light"></span>Available now</p>
+            <h3>The Agent Operator Field Guide</h3>
+            <p>Run a team of local and cloud agents without babysitting every task.</p>
+            <h4>What’s inside</h4>
+            <ul>
+              <li>A routing map for choosing the right model</li>
+              <li>Task briefs with explicit retry limits and stop rules</li>
+              <li>A review checklist for catching broken work before it ships</li>
+            </ul>
+            <a class="button" data-checkout="agent-field-guide" href="mailto:chris@runningonagents.com?subject=Agent%20Operator%20Field%20Guide">Get the Guide <span>$29</span><svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+            <details class="preview">
+              <summary>Read a sample</summary>
+              <div>
+                <h4>Give the reviewer a way to say no.</h4>
+                <p>Take a bug like “the menu covers the checkout button on a phone.” Before assigning the fix, define the proof you want back.</p>
+                <ol>
+                  <li>Have a local agent reproduce the bug at 375 pixels wide and save the screenshot.</li>
+                  <li>Pass the failing case and the relevant component to a coding model. Limit its edits to that component.</li>
+                  <li>Ask a separate reviewer to open the menu, close it, and tap the button. Require a screenshot and a passing interaction test.</li>
+                </ol>
+                <p>After two failed attempts, stop the loop. Read both failures before you spend another run on the same assumption.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+        <article>
+          <div class="product">
+            <span class="edition">Vol. 02</span>
+            <div class="cover ugc" aria-hidden="true">
+              <span>Running on Agents &nbsp; / &nbsp; 02</span>
+              Zero-Slop<br>AI UGC &amp;<br>Distribution<br><em>Playbook</em>
+            </div>
+          </div>
+          <div class="offer">
+            <p class="eyebrow"><span class="light"></span>Waitlist open</p>
+            <h3>The Zero-Slop AI UGC &amp; Distribution Playbook</h3>
+            <p>Turn a product demo into short videos that feel native to the feed and bring people to your product.</p>
+            <h4>What you’ll learn</h4>
+            <ul>
+              <li>Write three distinct hooks from one customer insight</li>
+              <li>Match lighting, eyelines and motion across AI shots</li>
+              <li>Compare cuts by signups per thousand views</li>
+            </ul>
+            <a class="button outline" href="mailto:chris@runningonagents.com?subject=Zero-Slop%20AI%20UGC%20Playbook%20waitlist&amp;body=Please%20add%20me%20to%20the%20waitlist%20for%20The%20Zero-Slop%20AI%20UGC%20%26%20Distribution%20Playbook.">Join Early Access <svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 </main>
-
-<footer class="foot">
+<footer>
   <div class="wrap">
-    <div class="foot-grid">
-      <div><a class="brand" href="#top"><img src="assets/logo.png" alt="" width="34" height="34">Running on Agents</a><p>Ideas to income. On repeat.</p></div>
-      <div><h3>Explore</h3><ul><li><a href="stack/">AI Stack</a></li><li><a href="#builds">Builds</a></li><li><a href="https://x.com/RunningOnAgents" target="_blank" rel="noopener noreferrer">X (@RunningOnAgents)</a></li></ul></div>
-      <div><h3>Read</h3><ul><li><a href="thesis/">The thesis</a></li><li><a href="build-log/">Build log</a></li></ul></div>
-      <div><h3>Apps &amp; Legal</h3><ul><li><a href="fallback/">FALLBACK</a></li><li><a href="support/">Support</a></li><li><a href="privacy/">Privacy</a></li><li><a href="terms/">Terms</a></li></ul></div>
-    </div>
-    <div class="foot-base"><span>&copy; 2026 Running on Agents LLC, Arizona, USA</span><a href="mailto:chris@runningonagents.com">chris@runningonagents.com</a></div>
+    <span>© 2026 Running on Agents LLC</span>
+    <a href="mailto:chris@runningonagents.com">chris@runningonagents.com <svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a href="https://x.com/RunningOnAgents">Follow on X <svg class="out" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a href="#top">Back to top <svg class="up" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
 </footer>
 </body>
