@@ -156,6 +156,11 @@ figcaption h4 {font-size:clamp(23px,2.05vw,34px)}
 .editions article {display:grid;grid-template-columns:33% 1fr;align-items:start;gap:8%}
 .offer h3 {font-size:clamp(24px,1.95vw,32px);text-wrap:balance}
 .offer .label {margin-bottom:13px;letter-spacing:.08em;font-size:11px}
+.parts {list-style:none;counter-reset:lesson;display:grid;gap:9px;padding:0;margin:14px 0 0;font-size:clamp(15px,1.08vw,17px);line-height:1.45;color:var(--text)}
+.parts li {counter-increment:lesson;display:grid;grid-template-columns:auto 1fr;gap:10px}
+.parts li::before {content:"Part " counter(lesson);color:var(--peach);font:12px/1.6 var(--mono);padding-top:1px}
+.offer>p.checkout-name:not(.label) {font-size:13px;line-height:1.4;margin-top:10px;max-width:34ch}
+details p+p {margin-top:12px}
 .offer .button {margin-top:24px;font-size:14px;min-height:48px;padding-inline:17px;gap:10px}
 .offer .button span {padding-left:10px;border-left:1px solid #17121855}
 details {font-size:15px;margin-top:10px}
@@ -165,6 +170,7 @@ summary::before {content:"+";color:var(--peach);font-size:19px;font-weight:400}
 details[open] summary::before {content:"−"}
 details h4 {font-size:18px;margin:18px 0 8px}
 .cover {position:relative;isolation:isolate;display:block;width:100%;aspect-ratio: .702;transform:perspective(900px) rotateY(10deg) rotateZ(-5deg);margin-top:8px;padding:9% 0 0 10%;font:400 clamp(27px,2.42vw,39px)/.96 var(--display);letter-spacing:-.015em;box-shadow:-2px 2px 1px #756967,-5px 4px 1px #403a3f,0 19px 32px #000b,inset 0 0 1px 1px #fff5;background:radial-gradient(ellipse 80% 71% at 42% 90%,#ffb35b,#e2644c 42%,#8d3844 66%,#241f2f 100%);border-radius:3px 1px 1px 3px;overflow:hidden}
+.cover.operator {font-size:clamp(23px,2.21vw,35px)}
 .cover.ugc {background:radial-gradient(ellipse 110% 65% at 85% 90%,#f59e78,#8766a4 44%,#574a82 65%,#1a1933);transform:perspective(900px) rotateY(9deg) rotateZ(4deg)}
 .cover:hover,.cover:focus-visible {transform:translateY(-7px) rotate(0);color:var(--ink)}
 .cover::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0007,#fff2 2%,#0004 4%,transparent 6%,#ffffff08 46%,transparent 78%)}
@@ -191,6 +197,7 @@ footer a:last-child {margin-left:3vw}
 @media (max-width:1120px) {
   .editions article {grid-template-columns:1fr;gap:32px;align-content:start}
   .cover {width:168px;font-size:30px;padding:15px 0 0 17px}
+  .cover.operator {font-size:28px}
   .cover small {font-size:7.5px}
   .editions {gap:8%}
   .intro {max-width:39ch}
@@ -264,7 +271,17 @@ footer a:last-child {margin-left:3vw}
   .examples p {font-size:17px}
   .editions {gap:48px;padding-top:34px}
   .editions article {grid-template-columns:28% 1fr;gap:7%}
+  .editions article:first-child {row-gap:0;align-items:center}
+  .editions article:first-child .offer {display:contents}
+  .editions article:first-child .label {grid-column:2;align-self:end}
+  .operator {grid-row:1/3}
+  .editions article:first-child h3 {grid-column:2;align-self:start}
+  .editions article:first-child .offer>:nth-child(n+3) {grid-column:1/-1;max-width:none;justify-self:start}
+  .editions article:first-child .offer>p:nth-child(3) {margin-top:24px}
   .cover {width:100%;font-size:4.6vw;padding:9% 0 0 10%}
+  .cover.operator {font-size:4.09vw}
+  .parts {font-size:14px}
+  .parts li {gap:7px}
   .cover small {font-size:1.04vw}
   .offer .label {font-size:10px;letter-spacing:.06em}
   .offer h3 {font-size:22px}
